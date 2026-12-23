@@ -12,7 +12,7 @@
 schema_version: 1
 
 context:
-  version: "1.12.0"
+  version: "1.14.1"
 
 package:
   name: fargparse
@@ -20,7 +20,7 @@ package:
 
 source:
   url: https://github.com/Goddard-Fortran-Ecosystem/fArgParse/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 171abd64f42503603715721faf0e262209145450ac38edb0bfa9cdb5c06423ef
+  sha256: 32250f452aeefaecc203cfaf553e8c991b118511af6645a39112a6c08f700ff2
 
 build:
   number: 0
